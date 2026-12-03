@@ -1,0 +1,11 @@
+{
+  "name": "CleanStreet",
+  "description": "Report Waste. Build a Cleaner Pune. A civic waste reporting and automated municipal complaint platform for Pune.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
