@@ -10,6 +10,8 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Gmail](https://img.shields.io/badge/Gmail_SMTP-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_CleanStreet-00C853?style=for-the-badge&logo=render&logoColor=white)](https://cleanstreet-z6t6.onrender.com/)
+> **Demo Mode:** This deployment is for educational and portfolio purposes. Complaints are not forwarded to Pune Municipal Corporation. The free hosting instance may take longer to start after inactivity, and stored data is temporary.
 
 [![Live Website](https://img.shields.io/badge/Live_Website-Visit_CleanStreet-00875A?style=for-the-badge)](https://cleanstreet.ai.studio)
 
