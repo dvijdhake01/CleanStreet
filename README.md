@@ -537,45 +537,27 @@ They do not represent verified municipal complaint registrations or confirmed wa
 
 ---
 
-## 📸 Project Screenshots
+## 📸 CleanStreet Demo Walkthrough
 
-The following screenshots can be added to the repository to demonstrate the platform.
+CleanStreet is a college Community Engagement Project for photo-based waste reporting in Pune. These screenshots show the actual app running locally in Demo Mode with sample data. No complaint was submitted and no email was sent to Pune Municipal Corporation (PMC) for this walkthrough.
 
-### 1. Homepage
+### 1. Start a waste report
 
-CleanStreet homepage with waste reporting, navigation and community statistics.
+From the homepage, select **Report Waste Now**. Residents can open the reporting form without creating an account.
 
-<!-- ![Homepage](screenshots/homepage.png) -->
+![CleanStreet homepage showing the Report Waste Now and Explore Waste Map buttons](docs/screenshots/01-home.png)
 
-### 2. Waste Reporting Form
+### 2. Add a photo and confirm the location
 
-Photograph upload, waste category selection and GPS location detection.
+Upload a waste photo or use the phone camera. Use GPS or adjust the map pin to identify where the waste is located before submitting.
 
-<!-- ![Report Waste](screenshots/report-waste.png) -->
+![CleanStreet reporting form showing the photo upload and GPS location controls](docs/screenshots/02-report.png)
 
-### 3. Complaint Submission
+### 3. Track the report by ID
 
-Successful complaint submission with a unique complaint ID.
+Enter the complaint ID to see the report details and status timeline. This example uses a preloaded demo record and does not represent a PMC case.
 
-<!-- ![Complaint Submission](screenshots/complaint-success.png) -->
-
-### 4. Administrator Dashboard
-
-Complaint management, analytics and email delivery monitoring.
-
-<!-- ![Admin Dashboard](screenshots/admin-dashboard.png) -->
-
-### 5. Automated Email
-
-Successful automated waste complaint email received in Gmail.
-
-<!-- ![Automated Email](screenshots/email-demo.png) -->
-
-### 6. Live Waste Map
-
-Interactive visualization of reported waste locations.
-
-<!-- ![Waste Map](screenshots/waste-map.png) -->
+![CleanStreet tracking page showing a sample complaint ID, its details, and status timeline](docs/screenshots/03-track.png)
 
 ---
 
