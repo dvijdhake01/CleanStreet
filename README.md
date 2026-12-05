@@ -29,7 +29,7 @@ CleanStreet stores complaint information in SQLite, generates a unique complaint
 
 The system is designed to notify **Pune Municipal Corporation (PMC)** through a configured municipal email address when Live Mode is enabled.
 
-Our mission is to bridge the communication gap between citizens and municipal authorities while encouraging environmental responsibility and community participation.
+The project aims to bridge the communication gap between citizens and municipal authorities while encouraging environmental responsibility and community participation.
 
 ---
 
@@ -722,14 +722,9 @@ The project aims to support these goals through improved cleanliness awareness, 
 
 ---
 
-## 👥 Development Team
+## 👨‍💻 Project Developer
 
-| Name | Roll Number |
-|---|---|
-| Mandar Deshpande | CO2024 |
-| Gaurav Devkatte | CO2027 |
-| Dvij Dhake | CO2028 |
-| Varad Gondge | CO2043 |
+CleanStreet was designed and developed independently by **Dvij Dhake** (roll no. **CO2028**).
 
 ### 👨‍🏫 Project Guide
 
@@ -778,15 +773,13 @@ The project aims to support these goals through improved cleanliness awareness, 
 
 ## 🙏 Acknowledgement
 
-We would like to express our sincere gratitude to our project guide, Prof. Santosh Shinde, and the Department of Computer Engineering at Trinity College of Engineering and Research, Pune, for their guidance and support throughout the development of CleanStreet.
-
-We also thank our faculty members, teammates and everyone who supported our Community Engagement Project.
+I thank my project guide, Prof. Santosh Shinde, and the Department of Computer Engineering at Trinity College of Engineering and Research, Pune, for their guidance and support during this Community Engagement Project.
 
 ---
 
 ## © Copyright
 
-Copyright © 2026 CleanStreet Project Team.
+Copyright © 2026 Dvij Dhake.
 
 All rights reserved.
 
@@ -807,7 +800,7 @@ Third-party libraries and dependencies remain subject to their respective licens
 </p>
 
 <p align="center">
-  Developed with dedication by Computer Engineering students.
+  Developed independently by Dvij Dhake.
 </p>
 
 <p align="center">
